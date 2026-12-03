@@ -951,7 +951,7 @@ export default function Template1() {
 
                                                 {/* Couple art */}
                                                 <div
-                                                    className={`relative z-10 mt-4 h-[300px] w-full pb-4 sm:absolute sm:bottom-[5%] sm:mt-0 sm:h-[60%] sm:w-[46%] sm:pb-0 ${artLeft ? "sm:left-[3%]" : "sm:right-[3%]"
+                                                    className={`relative -bottom-6 z-10 mt-4 h-[300px] w-full pb-4 sm:absolute sm:-bottom-[5%] sm:mt-0 sm:h-[82%] sm:pb-0 ${artLeft ? "sm:-left-[2%] sm:w-[58%]" : "sm:-right-[2%] sm:w-[50%]"
                                                         }`}
                                                 >
                                                     <img
