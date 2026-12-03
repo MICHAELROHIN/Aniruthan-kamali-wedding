@@ -1201,8 +1201,8 @@ export default function Template1() {
                         </div>
 
                         <h2 className="flyer-names">
-                            <span className="block">Ram &amp;</span>
-                            <span className="block">Jaanu</span>
+                            <span className="block">Aniruthan &amp;</span>
+                            <span className="block">Kamali</span>
                         </h2>
 
                         <div className="flyer-divider" />
