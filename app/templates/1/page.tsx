@@ -544,6 +544,11 @@ export default function Template1() {
     const cd = useCountdown(WEDDING_DATE);
     const [mounted, setMounted] = useState(false);
     useEffect(() => setMounted(true), []);
+    useEffect(() => {
+        if (audioRef.current) {
+            audioRef.current.volume = 0.2;
+        }
+    }, []);
 
     // 1. Initial Envelope Click -> Directly Opens Main Page (No popup)
     const handleOpenEnvelope = () => {
@@ -778,9 +783,9 @@ export default function Template1() {
                             <p className="mt-3 font-serif-display font-normal text-base sm:text-lg leading-relaxed text-[#4a1c24]/90">
                                 S/O
                                 <br />
-                                Shri. Udhaya Kumar
+                                Shri. Udayakumar
                                 <br />
-                                &amp; Smt. Amudha
+                                &amp; Smt. Amutha
                             </p> 
 
                             <p className="mt-5 font-script text-2xl sm:text-4xl text-[#791526] italic">
@@ -1029,7 +1034,7 @@ export default function Template1() {
                                 WITH LOVE
                             </p>
                             <h2 className="mt-2 font-script text-4xl sm:text-5xl text-[#fff8f0]">
-                                Udhaya Kumar Family
+                                Udayakumar & Loganathan Family
                             </h2>
                             <Flower />
                             <p className="font-serif-display text-base italic text-[#fff8f0]/90">Eagerly waiting for your presence,</p>
