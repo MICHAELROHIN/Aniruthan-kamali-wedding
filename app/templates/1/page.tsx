@@ -546,7 +546,7 @@ export default function Template1() {
     useEffect(() => setMounted(true), []);
     useEffect(() => {
         if (audioRef.current) {
-            audioRef.current.volume = 0.2;
+            audioRef.current.volume = 0.1;
         }
     }, []);
 
